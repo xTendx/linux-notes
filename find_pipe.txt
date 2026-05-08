@@ -1,0 +1,41 @@
+| Опція         | Значення          | Приклад                                |
+| ------------- | ----------------- | -------------------------------------- |
+| `.`           | де шукати         | `find .`                               |
+| `-name`       | ім’я файла        | `find . -name "*.txt"`                 |
+| `-iname`      | ignore case       | `find . -iname "*.TXT"`                |
+| `-type`       | тип файла         | `find . -type f`                       |
+| `-maxdepth`   | макс. глибина     | `find . -maxdepth 1`                   |
+| `-mindepth`   | мін. глибина      | `find . -mindepth 2`                   |
+| `-size`       | розмір            | `find . -size +100M`                   |
+| `-user`       | owner             | `find . -user tendeweny`               |
+| `-group`      | group             | `find . -group users`                  |
+| `-perm`       | permissions       | `find . -perm 644`                     |
+| `-mtime`      | modified days     | `find . -mtime -7`                     |
+| `-atime`      | access days       | `find . -atime -1`                     |
+| `-ctime`      | inode change days | `find . -ctime +30`                    |
+| `-newer`      | новіше за файл    | `find . -newer file.txt`               |
+| `-empty`      | порожні           | `find . -empty`                        |
+| `-delete`     | видалити          | `find . -delete`                       |
+| `-exec`       | виконати команду  | `find . -exec rm {} \;`                |
+| `-exec ... +` | batch exec        | `find . -exec rm {} +`                 |
+| `-print`      | print path        | `find . -print`                        |
+| `-printf`     | formatted output  | `find . -printf "%f\n"`                |
+| `-ls`         | як `ls -dils`     | `find . -ls`                           |
+| `-prune`      | пропустити папку  | `find . -name node_modules -prune`     |
+| `-path`       | match path        | `find . -path "./src/*"`               |
+| `-regex`      | regex path        | `find . -regex ".*txt"`                |
+| `-not` / `!`  | NOT               | `find . ! -name "*.txt"`               |
+| `-o`          | OR                | `find . -name "*.txt" -o -name "*.md"` |
+| `-a`          | AND               | `find . -type f -a -size +1M`          |
+| `-quit`       | stop after first  | `find . -name a.txt -quit`             |
+| `-print0`     | null separator    | `find . -print0`                       |
+
+| Символ | Тип            |
+| ------ | -------------- |
+| `f`    | звичайний файл |
+| `d`    | директорія     |
+| `l`    | symlink        |
+| `b`    | block device   |
+| `c`    | char device    |
+| `p`    | pipe           |
+| `s`    | socket         |

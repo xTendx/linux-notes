@@ -1,0 +1,34 @@
+| Конструкція     | Значення           | Приклад                               |
+| --------------- | ------------------ | ------------------------------------- |
+| `{print}`       | друк рядка         | `awk '{print}'`                       |
+| `{print $1}`    | 1 поле             | `awk '{print $1}'`                    |
+| `{print $1,$3}` | кілька полів       | `awk '{print $1,$3}'`                 |
+| `NR`            | номер рядка        | `awk '{print NR}'`                    |
+| `NF`            | кількість полів    | `awk '{print NF}'`                    |
+| `$0`            | весь рядок         | `awk '{print $0}'`                    |
+| `$1`            | 1 поле             | `awk '{print $1}'`                    |
+| `$2`            | 2 поле             | `awk '{print $2}'`                    |
+| `BEGIN{}`       | до читання         | `awk 'BEGIN{print "start"}'`          |
+| `END{}`         | після читання      | `awk 'END{print "done"}'`             |
+| `-F`            | delimiter          | `awk -F':'`                           |
+| `if`            | умова              | `awk '{if($1>5) print}'`              |
+| `for`           | цикл               | `awk '{for(i=1;i<=NF;i++) print $i}'` |
+| `printf`        | форматований print | `awk '{printf "%s",$1}'`              |
+
+| Оператор | Значення   |
+| -------- | ---------- |
+| `==`     | equals     |
+| `!=`     | not equals |
+| `>`      | greater    |
+| `<`      | less       |
+| `>=`     | greater eq |
+| `<=`     | less eq    |
+
+| Regex   | Значення  |
+| ------- | --------- |
+| `^`     | start     |
+| `$`     | end       |
+| `.`     | any char  |
+| `*`     | repeat    |
+| `[0-9]` | digit     |
+| `[a-z]` | lowercase |

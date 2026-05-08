@@ -1,0 +1,34 @@
+  [:alpha:]       усі букви
+  [:blank:]       пробіли й табуляції
+  [:cntrl:]       керуючі символи
+  [:digit:]       цифри
+  [:graph:]       друковані символи без пробілу
+  [:lower:]       малі літери
+  [:print:]       усі друковані символи
+  [:punct:]       пунктуація
+  [:space:]       усі пробільні символи
+  [:upper:]       великі літери
+  [:xdigit:]      шістнадцяткові цифри
+  [=CHAR=]        усі символи, еквівалентні CHAR
+
+Спеціальні послідовності:
+
+  \NNN            символ з вісімковим кодом NNN
+  \\              зворотний слеш
+  \a              звуковий сигнал BEL
+  \b              backspace
+  \f              form feed
+  \n              новий рядок
+  \r              повернення каретки
+  \t              табуляція
+  \v              вертикальна табуляція
+
+| Команда       | Що робить                | Приклад        |
+| ------------- | ------------------------ | -------------- |
+| `tr a-z A-Z`  | lowercase → uppercase    | `tr a-z A-Z`   |
+| `tr A-Z a-z`  | uppercase → lowercase    | `tr A-Z a-z`   |
+| `tr '\n' ' '` | newline → space          | `tr '\n' ' '`  |
+| `tr -d`       | delete chars             | `tr -d 'a'`    |
+| `tr -s`       | squeeze repeats          | `tr -s ' '`    |
+| `tr -cd`      | delete everything except | `tr -cd '0-9'` |
+| `tr ' ' '\n'` | space → newline          | `tr ' ' '\n'`  |

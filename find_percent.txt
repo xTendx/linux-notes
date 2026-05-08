@@ -1,0 +1,36 @@
+| Placeholder | Значення              | Приклад output    |
+| ----------- | --------------------- | ----------------- |
+| `%f`        | ім’я файла            | `file.txt`        |
+| `%p`        | повний шлях           | `./docs/file.txt` |
+| `%P`        | шлях без `./`         | `docs/file.txt`   |
+| `%h`        | директорія файла      | `./docs`          |
+| `%H`        | starting point find   | `.`               |
+| `%s`        | розмір у байтах       | `1024`            |
+| `%k`        | розмір у KB           | `4`               |
+| `%b`        | blocks                | `8`               |
+| `%i`        | inode number          | `123456`          |
+| `%m`        | permissions octal     | `644`             |
+| `%M`        | permissions rwxrwxrwx | `-rw-r--r--`      |
+| `%u`        | owner username        | `misha`           |
+| `%U`        | owner UID             | `1000`            |
+| `%g`        | group name            | `users`           |
+| `%G`        | group GID             | `1000`            |
+| `%y`        | file type             | `f`               |
+| `%Y`        | symlink target type   | `f`               |
+| `%l`        | symlink target        | `/tmp/a`          |
+| `%n`        | hard link count       | `1`               |
+| `%d`        | depth                 | `2`               |
+| `%D`        | device number         | `2050`            |
+| `%F`        | filesystem type       | `ext4`            |
+| `%a`        | last access time      | `Thu May 8 15:00` |
+| `%A@`       | access timestamp      | `1715179200.0`    |
+| `%t`        | modified time         | `Thu May 8 15:00` |
+| `%T@`       | modified timestamp    | `1715179200.0`    |
+| `%c`        | change time           | `Thu May 8 15:00` |
+| `%C@`       | change timestamp      | `1715179200.0`    |
+| `%TY`       | year                  | `2026`            |
+| `%Tm`       | month                 | `05`              |
+| `%Td`       | day                   | `08`              |
+| `%TH`       | hour                  | `15`              |
+| `%TM`       | minute                | `42`              |
+| `%TS`       | seconds               | `03.1234567890`   |
